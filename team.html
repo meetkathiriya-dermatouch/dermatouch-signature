@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dermatouch Email Signature</title>
+<meta name="description" content="Create your Dermatouch email signature: type your name, title and email, copy it and paste it into Gmail.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE clinical skincare brand, calm and precise
+   IDEA a lab protocol card: fill the form, the specimen (your signature) updates beside it
+   PICTURE the live signature inside a mock email, on a Dermatouch teal field
+   COLOUR white ground, teal #03A196 field, ink #111, champagne gold accent
+   TYPE Albert Sans (Dermatouch's typeface); the signature itself is Arial like Gmail
+   LAYOUT laptop: form left, preview right; phone: title, preview, form */
+:root{color-scheme:light;--bg:#ffffff;--ink:#111111;--mute:#5b6967;--teal:#03A196;--deep:#027a71;--edge:#d5ecea;--panel:#f4fbfa;--gold:#C9983E}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Albert Sans",Arial,sans-serif;overflow-x:clip}
+h1,h2{margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.top{padding:clamp(22px,3vw,40px) max(5vw,16px) 18px;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:end;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:16px}
+.brand img{width:132px;height:auto;display:block}
+.top h1{font-size:clamp(28px,4vw,42px);font-weight:800}
+.top p{margin:0;max-width:48ch;color:var(--mute)}
+.wrap{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.3fr)}
+@media(max-width:920px){.wrap{grid-template-columns:minmax(0,1fr)}.stage{order:-1}}
+.form{padding:clamp(22px,3vw,44px) max(5vw,16px);display:grid;gap:14px;align-content:start}
+.form h2{font-size:21px;font-weight:800;display:flex;gap:10px;align-items:baseline;margin-top:6px}
+.num{flex:none;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-size:14px;display:inline-grid;place-items:center;transform:translateY(-2px)}
+label{display:block;font-size:14px;font-weight:700;margin:0 0 5px}
+label small{font-weight:500;color:var(--mute)}
+input[type=text],input[type=email],input[type=tel],input[type=url]{width:100%;font:16px/1.3 "Albert Sans",Arial,sans-serif;padding:11px 12px;border:1px solid var(--edge);border-radius:8px;background:#fff;color:var(--ink)}
+input:focus,button:focus-visible{outline:3px solid color-mix(in srgb,var(--teal) 40%,transparent);outline-offset:2px;border-color:var(--teal)}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:14px}
+.checks{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+.checks label{display:flex;gap:8px;align-items:center;font-weight:500;margin:0;min-height:32px;cursor:pointer}
+.checks input{width:18px;height:18px;accent-color:var(--teal)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+button{font:700 16px "Albert Sans",Arial,sans-serif;min-height:48px;padding:0 22px;border-radius:8px;cursor:pointer;border:1px solid var(--teal)}
+.primary{background:var(--teal);color:#fff}
+.primary:hover{background:var(--deep)}
+.ghost{background:#fff;color:var(--teal)}
+.ghost:hover{background:var(--panel)}
+.status{min-height:24px;font-size:15px}
+.status.ok{color:var(--teal)}
+.status.warn{color:#9a5b00}
+ol{margin:0;padding-left:20px;font-size:15px}
+ol li{margin:4px 0}
+kbd{font:13px ui-monospace,Menlo,monospace;border:1px solid var(--edge);border-radius:4px;padding:0 4px}
+details{border:1px solid var(--edge);border-radius:8px;background:var(--panel);padding:10px 14px}
+summary{cursor:pointer;font-weight:700}
+textarea{width:100%;height:150px;margin-top:8px;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--edge);border-radius:6px;padding:8px;resize:vertical}
+.stage{background:var(--teal);padding:clamp(22px,3.5vw,52px) max(4vw,16px);display:flex;flex-direction:column;justify-content:flex-start}
+.tag{color:#e9fbf9;font-size:14px;margin:0 0 10px}
+.mail{background:#fff;color:#222;border-radius:10px;box-shadow:0 18px 40px -18px rgba(0,40,36,.55);overflow:hidden;width:100%;max-width:640px}
+.mbar{background:#f2f6fc;font:500 14px/1 Arial,sans-serif;padding:12px 16px;color:#1f1f1f}
+.mrow{border-bottom:1px solid #eceff1;padding:9px 16px;font:14px/1.3 Arial,sans-serif;color:#5f6368}
+.mbody{padding:16px;font:14px/1.5 Arial,sans-serif}
+.mbody p{margin:0 0 14px}
+#sig{overflow:hidden}
+.note{color:#e9fbf9;font-size:14px;margin:14px 0 0;max-width:640px}
+footer{padding:18px max(5vw,16px) 28px;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <img src="logo-anim.gif" alt="Dermatouch">
+    <h1>Your email signature</h1>
+  </div>
+  <p>Type your details, check the preview, copy it and paste it into Gmail. The logo, film and icons animate in every email you send.</p>
+</header>
+
+<main class="wrap">
+  <section class="form" aria-label="Your details">
+    <h2><span class="num">1</span>Your details</h2>
+    <div>
+      <label for="name">Full name</label>
+      <input type="text" id="name" autocomplete="name" placeholder="e.g. Priya Shah">
+    </div>
+    <div class="row2">
+      <div>
+        <label for="title">Job title</label>
+        <input type="text" id="title" autocomplete="organization-title" placeholder="e.g. Brand Manager">
+      </div>
+      <div>
+        <label for="tag">Tag <small>optional, e.g. AI</small></label>
+        <input type="text" id="tag" maxlength="12" placeholder="Leave empty for none">
+      </div>
+    </div>
+    <div class="row2">
+      <div>
+        <label for="email">Work email</label>
+        <input type="email" id="email" autocomplete="email" placeholder="name@dermatouch.com">
+      </div>
+      <div>
+        <label for="phone">Phone <small>optional</small></label>
+        <input type="tel" id="phone" autocomplete="tel" placeholder="+91 98765 43210">
+      </div>
+    </div>
+    <div>
+      <label for="li">Your LinkedIn <small>optional</small></label>
+      <input type="url" id="li" placeholder="https://www.linkedin.com/in/your-name">
+    </div>
+    <div class="checks">
+      <label><input type="checkbox" id="regards" checked> Start with "Regards,"</label>
+      <label><input type="checkbox" id="film" checked> Include the product film</label>
+    </div>
+
+    <h2><span class="num">2</span>Copy it</h2>
+    <div class="btns">
+      <button class="primary" id="copy" type="button">Copy signature</button>
+      <button class="ghost" id="copyCode" type="button">Copy HTML code</button>
+    </div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+
+    <h2><span class="num">3</span>Paste into Gmail</h2>
+    <ol>
+      <li>Gmail → gear icon → <b>See all settings</b> → <b>General</b>.</li>
+      <li>Scroll to <b>Signature</b> → <b>Create new</b> (or click your existing one).</li>
+      <li>Click inside the signature box, press <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>A</kbd>, then <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>V</kbd>.</li>
+      <li>Under <b>Signature defaults</b>, choose it for new emails and replies.</li>
+      <li>Scroll to the bottom and click <b>Save Changes</b>. Send yourself a test.</li>
+    </ol>
+    <details>
+      <summary>HTML code</summary>
+      <textarea id="code" readonly aria-label="Signature HTML code"></textarea>
+    </details>
+  </section>
+
+  <section class="stage" aria-label="Preview">
+    <p class="tag">Live preview</p>
+    <div class="mail">
+      <div class="mbar">New message</div>
+      <div class="mrow">To &nbsp;<span style="color:#202124">team@dermatouch.com</span></div>
+      <div class="mbody">
+        <p>Hi team,<br>Sharing the update below.</p>
+        <div id="sig"></div>
+      </div>
+    </div>
+    <p class="note">If Copy doesn't work in your browser, select the signature in this preview with your mouse, copy it, and paste it into Gmail.</p>
+  </section>
+</main>
+
+<footer>Images are hosted at github.com/meetkathiriya-dermatouch/dermatouch-signature. Please don't rename or delete them, or signatures in sent emails will break.</footer>
+
+<script>
+{
+const B = 'https://cdn.jsdelivr.net/gh/meetkathiriya-dermatouch/dermatouch-signature@main/';
+const T = '#03A196';
+const SOCIAL = [
+  ['ig.png', 'Instagram', 'https://www.instagram.com/dermatouchskincare'],
+  ['fb.png', 'Facebook', 'https://www.facebook.com/thedermatouch'],
+  ['li.png', 'LinkedIn', 'https://www.linkedin.com/company/79597476/'],
+  ['yt.png', 'YouTube', 'https://www.youtube.com/@dermatouch.official'],
+  ['pin.png', 'Pinterest', 'https://in.pinterest.com/dermatouchofficial/']
+];
+const WEB = 'https://www.dermatouch.com/';
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const F = ['name', 'title', 'tag', 'email', 'phone', 'li'];
+
+const img = (f, w, h, alt) => `<img src="${B}${f}" width="${w}" height="${h}" alt="${esc(alt)}" style="display:block;border:0;width:${w}px;height:${h}px;">`;
+const contact = (icon, alt, href, text) =>
+  `<tr><td valign="middle" style="padding:0 9px 5px 0;"><a href="${href}" style="text-decoration:none;">${img(icon, 20, 20, alt)}</a></td>`
+  + `<td valign="middle" style="padding:0 0 5px 0;font-size:13px;line-height:20px;"><a href="${href}" style="color:#222222;text-decoration:none;">${esc(text)}</a></td></tr>`;
+
+const read = () => {
+  const d = {};
+  F.forEach(k => d[k] = $(k).value.trim());
+  d.regards = $('regards').checked;
+  d.film = $('film').checked;
+  return d;
+};
+
+const sigHTML = d => {
+  const name = d.name || 'Your Name';
+  const title = d.title || 'Your job title';
+  const email = d.email || 'name@dermatouch.com';
+  const chip = d.tag ? `&nbsp; <span style="display:inline-block;padding:0 6px;background-color:${T};border-radius:3px;color:#FFFFFF;font-size:10px;font-weight:bold;line-height:16px;letter-spacing:1px;">${esc(d.tag)}</span>` : '';
+  const icons = SOCIAL.map(([f, alt, href]) => `<td style="padding:0 7px 0 0;"><a href="${href}" style="text-decoration:none;">${img(f, 24, 24, alt)}</a></td>`).join('');
+  let rows = contact('mail.gif', 'Email', 'mailto:' + esc(email), email) + contact('globe.gif', 'Website', WEB, 'www.dermatouch.com');
+  if (d.phone) rows += contact('phone.png', 'Phone', 'tel:' + esc(d.phone.replace(/[^\d+]/g, '')), d.phone);
+  if (d.li && /^https?:\/\//i.test(d.li)) rows += contact('li.png', 'LinkedIn', esc(d.li), 'LinkedIn profile');
+  return `<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#222222;">`
+    + (d.regards ? `<tr><td style="padding:0 0 12px 0;font-size:14px;font-weight:bold;color:#222222;">Regards,</td></tr>` : '')
+    + `<tr><td><table cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="background-color:#FFFFFF;border:1px solid #E3EEEC;border-radius:16px;border-collapse:separate;">`
+    + `<tr><td style="padding:14px 14px 10px 14px;"><table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tr>`
+    + `<td width="198" valign="middle" style="width:198px;"><a href="${WEB}" style="text-decoration:none;">${img('logo-anim.gif', 198, 100, 'Dermatouch')}</a></td>`
+    + `<td valign="middle" style="border-left:1px solid #DCEFEC;padding:4px 0 4px 18px;">`
+    + `<div style="font-size:22px;line-height:26px;font-weight:bold;color:#111111;">${esc(name)}</div>`
+    + `<div style="padding:7px 0 7px 0;line-height:0;font-size:0;">${img('line.gif', 200, 4, '')}</div>`
+    + `<div style="font-size:13px;line-height:20px;color:#555555;">${esc(title)}${chip}</div>`
+    + `</td></tr></table></td></tr>`
+    + `<tr><td style="padding:0 14px 12px 14px;"><table cellpadding="0" cellspacing="0" border="0" width="480" style="border-collapse:collapse;width:480px;"><tr>`
+    + `<td width="200" valign="middle" style="width:200px;padding:0 0 0 17px;"><table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tr>${icons}</tr></table></td>`
+    + `<td valign="middle" style="padding:0 0 0 18px;"><table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">${rows}</table></td>`
+    + `</tr></table></td></tr>`
+    + (d.film ? `<tr><td style="padding:0 14px 14px 14px;">${img('film.gif', 480, 124, 'Dermatouch Bright & Even range: face wash, toner and sunscreen. Skincare for Indian skin')}</td></tr>` : '')
+    + `</table></td></tr></table>`;
+};
+
+const plain = d => [d.regards ? 'Regards,' : '', d.name, d.title + (d.tag ? ' (' + d.tag + ')' : ''), 'Dermatouch', d.email, d.phone, 'www.dermatouch.com'].filter(Boolean).join('\n');
+
+const render = () => {
+  const d = read();
+  const html = sigHTML(d);
+  $('sig').innerHTML = html;
+  $('code').value = html;
+  try { localStorage.setItem('dtSig', JSON.stringify(d)); } catch (e) {}
+  fit();
+};
+
+const fit = () => {
+  const box = $('sig'), inner = box.firstElementChild;
+  if (!inner) return;
+  box.style.zoom = 1;
+  box.style.zoom = Math.min(1, (box.parentElement.clientWidth - 2) / inner.scrollWidth);
+};
+
+try {
+  const saved = JSON.parse(localStorage.getItem('dtSig') || 'null');
+  if (saved) {
+    F.forEach(k => { if (saved[k]) $(k).value = saved[k]; });
+    $('regards').checked = saved.regards !== false;
+    $('film').checked = saved.film !== false;
+  }
+} catch (e) {}
+
+document.querySelectorAll('input').forEach(i => i.addEventListener('input', render));
+const ro = new ResizeObserver(fit);
+ro.observe(document.querySelector('.mbody'));
+render();
+
+const say = (m, k) => { $('status').textContent = m; $('status').className = 'status ' + k; };
+const missing = () => ['name', 'title', 'email'].filter(k => !$(k).value.trim());
+
+$('copy').addEventListener('click', async () => {
+  const miss = missing();
+  if (miss.length) { say('Please fill in: ' + miss.join(', ') + '.', 'warn'); $(miss[0]).focus(); return; }
+  const d = read(), html = sigHTML(d);
+  try {
+    await navigator.clipboard.write([new ClipboardItem({
+      'text/html': new Blob([html], { type: 'text/html' }),
+      'text/plain': new Blob([plain(d)], { type: 'text/plain' })
+    })]);
+    say('Copied. Now paste it into Gmail (step 3).', 'ok');
+    return;
+  } catch (e) {}
+  try {
+    const r = document.createRange();
+    r.selectNodeContents($('sig'));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    const ok = document.execCommand('copy');
+    s.removeAllRanges();
+    if (ok) { say('Copied. Now paste it into Gmail (step 3).', 'ok'); return; }
+  } catch (e) {}
+  say('Your browser blocked copying. Select the signature in the preview, copy it, and paste it into Gmail.', 'warn');
+});
+
+$('copyCode').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(sigHTML(read())); say('HTML code copied.', 'ok'); }
+  catch (e) { $('code').closest('details').open = true; $('code').select(); say('Select the code and copy it.', 'warn'); }
+});
+}
+</script>
+</body>
+</html>
